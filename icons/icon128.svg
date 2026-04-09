@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- 背景 -->
+  <rect width="128" height="128" rx="24" fill="#4a8fd4"/>
+  <!-- 紙張 -->
+  <rect x="22" y="18" width="72" height="92" rx="7" fill="white"/>
+  <!-- 折角 -->
+  <path d="M78 18 L94 34 H80 Q78 34 78 32 Z" fill="#c8dff4"/>
+  <path d="M78 18 L94 34 H80 Q78 34 78 32 Z" fill="none" stroke="#4a8fd4" stroke-width="0.5"/>
+  <!-- 文字行 -->
+  <rect x="34" y="44" width="48" height="4.5" rx="2.25" fill="#4a8fd4"/>
+  <rect x="34" y="56" width="50" height="3.5" rx="1.75" fill="#b0c8e8"/>
+  <rect x="34" y="66" width="46" height="3.5" rx="1.75" fill="#b0c8e8"/>
+  <rect x="34" y="76" width="50" height="3.5" rx="1.75" fill="#b0c8e8"/>
+  <rect x="34" y="86" width="38" height="3.5" rx="1.75" fill="#b0c8e8"/>
+  <!-- 圖片占位 -->
+  <rect x="34" y="98" width="52" height="6" rx="3" fill="#d0e4f4"/>
+  <!-- 右側書本圖示 -->
+  <circle cx="99" cy="96" r="22" fill="#2d6fb4"/>
+  <path d="M90 87 Q90 85 92 85 L99 85 L106 85 Q108 85 108 87 L108 105 Q108 107 106 107 L99 107 L92 107 Q90 107 90 105 Z"
+        fill="white" opacity="0.9"/>
+  <rect x="94" y="90" width="10" height="2" rx="1" fill="#2d6fb4"/>
+  <rect x="94" y="95" width="10" height="2" rx="1" fill="#9ab8d8"/>
+  <rect x="94" y="100" width="7"  height="2" rx="1" fill="#9ab8d8"/>
+  <line x1="99" y1="85" x2="99" y2="107" stroke="#c8dff4" stroke-width="1"/>
+</svg>
